@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" fill="none">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1440" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064C51"/>
+      <stop offset="50%" stop-color="#053F43"/>
+      <stop offset="100%" stop-color="#064C51"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45B49D" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#45B49D" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="600" fill="url(#heroGrad)"/>
+  <!-- Grid lines -->
+  <g stroke="url(#lineGrad)" stroke-width="1">
+    <line x1="0" y1="100" x2="1440" y2="100"/>
+    <line x1="0" y1="200" x2="1440" y2="200"/>
+    <line x1="0" y1="300" x2="1440" y2="300"/>
+    <line x1="0" y1="400" x2="1440" y2="400"/>
+    <line x1="0" y1="500" x2="1440" y2="500"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+    <line x1="800" y1="0" x2="800" y2="600"/>
+    <line x1="1000" y1="0" x2="1000" y2="600"/>
+    <line x1="1200" y1="0" x2="1200" y2="600"/>
+  </g>
+  <!-- Accent dots -->
+  <circle cx="400" cy="200" r="3" fill="#45B49D" opacity="0.3"/>
+  <circle cx="800" cy="300" r="3" fill="#B7E568" opacity="0.2"/>
+  <circle cx="1000" cy="100" r="3" fill="#45B49D" opacity="0.2"/>
+  <circle cx="600" cy="400" r="3" fill="#B7E568" opacity="0.15"/>
+  <circle cx="200" cy="500" r="3" fill="#45B49D" opacity="0.15"/>
+  <circle cx="1200" cy="200" r="3" fill="#45B49D" opacity="0.25"/>
+  <!-- Floating code brackets -->
+  <g opacity="0.06" fill="#45B49D">
+    <text x="150" y="150" font-family="monospace" font-size="40">&lt;/&gt;</text>
+    <text x="900" y="450" font-family="monospace" font-size="30">{...}</text>
+    <text x="1100" y="150" font-family="monospace" font-size="35">[ ]</text>
+    <text x="350" y="500" font-family="monospace" font-size="25">( )</text>
+  </g>
+</svg>

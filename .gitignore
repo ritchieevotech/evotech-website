@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large PDFs (source materials)
+EvotechPitchDeck.pdf
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node
+node_modules/

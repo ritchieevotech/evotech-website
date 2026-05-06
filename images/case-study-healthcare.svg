@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" rx="12" fill="#064C51"/>
+  <rect x="1" y="1" width="398" height="238" rx="11" stroke="#45B49D" stroke-opacity="0.2"/>
+  <!-- Heart/health icon -->
+  <g transform="translate(150, 50)">
+    <path d="M50 30C50 15 35 5 25 15C15 5 0 15 0 30C0 50 25 70 50 90C75 70 100 50 100 30C100 15 85 5 75 15C65 5 50 15 50 30Z" fill="#45B49D" fill-opacity="0.15" stroke="#45B49D" stroke-width="1.5"/>
+    <!-- Heartbeat line -->
+    <path d="M10 45H30L38 25L50 65L62 35L70 45H90" stroke="#45B49D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Satisfaction meter -->
+  <g transform="translate(120, 160)">
+    <rect x="0" y="10" width="160" height="8" rx="4" fill="#45B49D" fill-opacity="0.1"/>
+    <rect x="0" y="10" width="115" height="8" rx="4" fill="#45B49D" fill-opacity="0.5"/>
+    <text x="170" y="18" font-family="system-ui" font-size="14" fill="#45B49D" font-weight="600">+43%</text>
+  </g>
+</svg>
